@@ -46,6 +46,8 @@ Broader matrix and scale expansion depend on committed demand and capacity.
 
 Let partners use AICR's configuration and validation through the deployment
 engines they already own, and maintain their integrations upstream.
+[ADR-032](docs/design/032-portable-integrations.md) proposes shared,
+vendor-neutral contracts for catalogs, discovery, validation, and evidence.
 
 - **Portable catalogs.** Carry partner-maintained catalogs through discovery,
   recipe resolution, bundling, and validation
@@ -62,19 +64,28 @@ engines they already own, and maintain their integrations upstream.
   community participation and the proposed CNCF contribution as a separate
   governance workstream.
 
-**Boundaries:** Start with concrete partner integrations. Broad adapter or
-accelerator expansion needs its own maintainer and acceptance criteria. CNCF
-project hosting is separate from conformance and remains subject to approval.
+**Boundaries:** AICR-maintained and partner-maintained integrations share the
+same bar: real-hardware validation, published evidence, and ongoing maintenance.
+Start with concrete integrations; broader adapter or accelerator expansion
+needs its own maintainer and acceptance criteria. CNCF project hosting is
+separate from conformance and remains subject to approval.
 
 ### Reach production workloads sooner
 
-Deepen selected training and inference paths, preserving the distinction
-between installed components, workload results, and production qualification.
+Shorten AICR's part of "time to production token": from an available Kubernetes
+cluster to an inference service that serves requests and passes the recipe's
+declared health, conformance, and performance checks. Apply the same
+qualification discipline to training workloads, with published evidence for
+the configuration tested.
 
-- **Workload recipes.** Qualify Run:ai inference, requalify Dynamo configurations
-  after stack changes, and close specific Slurm validation gaps
-  ([#3302](https://github.com/NVIDIA/aicr/issues/3302),
-  [#3882](https://github.com/NVIDIA/aicr/issues/3882),
+- **Near-term Run:ai milestone.** Complete real-workload qualification and
+  publish evidence for selected Run:ai inference configurations, including the
+  required performance gate. LWS, Knative, and NIM integration has landed;
+  qualification is the remaining milestone
+  ([#3302](https://github.com/NVIDIA/aicr/issues/3302)).
+- **Targeted workload gaps.** Requalify Dynamo configurations after stack
+  changes and close the standalone Slurm topology-membership validation gap
+  ([#3882](https://github.com/NVIDIA/aicr/issues/3882),
   [#2998](https://github.com/NVIDIA/aicr/issues/2998)).
 - **Security and transparency.** Verify the exact artifacts users consume,
   harden recipe-controlled workload defaults, and maintain runtime AI BOM
@@ -135,8 +146,8 @@ monitoring-only unless an operator opts in.
 
 ## Established in v1
 
-These foundations shipped in v1.0.0. They stay in scope and keep improving, but
-they are no longer open roadmap outcomes post 1.0.
+These foundations shipped in v1.0.0. They stay in force and keep improving, but
+they are no longer open roadmap outcomes.
 
 ### API stability
 
