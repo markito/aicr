@@ -34,7 +34,7 @@ makes project decisions, and manages releases.
 
 | Focus area | Outcome | Tracking |
 |---|---|---|
-| [Run more GPU systems with proven configurations](#run-more-gpu-systems-with-proven-configurations) | Selected environments gain reusable recipes with maintained qualification evidence | [#3153](https://github.com/NVIDIA/aicr/issues/3153), [#3076](https://github.com/NVIDIA/aicr/issues/3076) |
+| [Run more GPU-accelerated Kubernetes systems with proven configurations](#run-more-gpu-systems-with-proven-configurations) | Selected environments gain reusable recipes with maintained qualification evidence | [#3153](https://github.com/NVIDIA/aicr/issues/3153), [#3076](https://github.com/NVIDIA/aicr/issues/3076) |
 | [Enable Kubernetes ecosystem integrations](#enable-kubernetes-ecosystem-integrations) | Partners maintain catalogs, validate their environments, and publish evidence through their own platforms | [#3920](https://github.com/NVIDIA/aicr/issues/3920) |
 | [Reach production workloads sooner](#reach-production-workloads-sooner) | Users run selected workloads with verifiable artifacts, useful diagnostics, and qualified change paths | [#1041](https://github.com/NVIDIA/aicr/issues/1041), [#3154](https://github.com/NVIDIA/aicr/issues/3154) |
 
