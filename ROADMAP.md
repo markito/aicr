@@ -34,11 +34,11 @@ makes project decisions, and manages releases.
 
 | Focus area | Outcome | Tracking |
 |---|---|---|
-| [Run more GPU-accelerated Kubernetes systems with proven configurations](#run-more-gpu-systems-with-proven-configurations) | Selected environments gain reusable recipes with maintained qualification evidence | [#3153](https://github.com/NVIDIA/aicr/issues/3153), [#3076](https://github.com/NVIDIA/aicr/issues/3076) |
+| [Run more GPU-accelerated Kubernetes systems with proven configurations](#run-more-gpu-accelerated-kubernetes-with-proven-configurations) | Selected environments gain reusable recipes with maintained qualification evidence | [#3153](https://github.com/NVIDIA/aicr/issues/3153), [#3076](https://github.com/NVIDIA/aicr/issues/3076) |
 | [Enable Kubernetes ecosystem integrations](#enable-kubernetes-ecosystem-integrations) | Partners maintain catalogs, validate their environments, and publish evidence through their own platforms | [#3920](https://github.com/NVIDIA/aicr/issues/3920) |
-| [Reach production workloads sooner](#reach-production-workloads-sooner) | Users run selected workloads with verifiable artifacts, useful diagnostics, and qualified change paths | [#1041](https://github.com/NVIDIA/aicr/issues/1041), [#3154](https://github.com/NVIDIA/aicr/issues/3154) |
+| [Reach production workloads faster](#reach-production-workloads-faster) | Users run selected workloads with verifiable artifacts, useful diagnostics, and qualified change paths | [#1041](https://github.com/NVIDIA/aicr/issues/1041), [#3154](https://github.com/NVIDIA/aicr/issues/3154) |
 
-### Run more GPU systems with proven configurations
+### Run more GPU-Accelerated Kubernetes with proven configurations
 
 Expand recipe breadth across hardware and Kubernetes services, and deepen
 workload and platform coverage where users and maintainers can sustain it.
@@ -88,7 +88,7 @@ same bar: real-hardware validation, published evidence, and ongoing maintenance.
 Start with concrete integrations; broader adapter or accelerator expansion
 needs its own maintainer and acceptance criteria.
 
-### Reach production workloads sooner
+### Reach production workloads faster
 
 Shorten AICR's part of "time to production token": from an available Kubernetes
 cluster to an inference service that serves requests and passes the recipe's
