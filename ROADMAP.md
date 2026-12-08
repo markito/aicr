@@ -15,6 +15,21 @@ here. This file changes when an outcome is added, met, or retired.
 Listing work here is not a support claim. A recipe coordinate is Supported only
 under the [maturity](#maturity) rules below.
 
+## Next six months
+
+We aim to demonstrate one partner-maintained integration in which an external
+team maintains its own catalog, uses its existing deployment tools, and
+publishes signed validation results from its own CI. We plan to qualify
+selected Run:ai inference configurations with a real serving workload and
+published performance results, and verify that a representative GPU workload
+runs before an upgrade, after the upgrade, and after rollback for one release
+pair.
+
+We also plan to make it easier to contribute to and maintain AICR by
+documenting integrations in one place, holding regular public community
+meetings, and clarifying who reviews changes, makes project decisions, and
+manages releases.
+
 ## Focus areas
 
 | Focus area | Outcome | Tracking |
@@ -59,16 +74,18 @@ vendor-neutral contracts for catalogs, discovery, validation, and evidence.
 - **Developer and contributor experience.** Assess configuration and diagnosis
   workflows through coding agents, then address demonstrated friction. Improve
   guides for catalog authoring, validation, and evidence publication.
-- **CNCF alignment.** Extend existing AI Conformance checks and upstream-suite
-  integration ([#3710](https://github.com/NVIDIA/aicr/issues/3710)). Prepare
-  community participation and the proposed CNCF contribution as a separate
-  governance workstream.
+- **CNCF AI Conformance.** Extend the existing checks and improve integration
+  with the upstream test suite
+  ([#3710](https://github.com/NVIDIA/aicr/issues/3710)).
+- **Integration and adoption guides.** Publish an integrations page that shows
+  how to get started, who maintains each integration, and where to find
+  qualification evidence. Document how adopters use AICR in practice, with
+  examples they agree to share.
 
 **Boundaries:** AICR-maintained and partner-maintained integrations share the
 same bar: real-hardware validation, published evidence, and ongoing maintenance.
 Start with concrete integrations; broader adapter or accelerator expansion
-needs its own maintainer and acceptance criteria. CNCF project hosting is
-separate from conformance and remains subject to approval.
+needs its own maintainer and acceptance criteria.
 
 ### Reach production workloads sooner
 
@@ -116,12 +133,30 @@ Preserve resource identity and explain component transitions against the
 installed state ([#3154](https://github.com/NVIDIA/aicr/issues/3154),
 [#2424](https://github.com/NVIDIA/aicr/issues/2424)). Qualify a real
 release-to-release upgrade and rollback with retained evidence
-([#2534](https://github.com/NVIDIA/aicr/issues/2534)).
+([#2534](https://github.com/NVIDIA/aicr/issues/2534)). For the selected
+release pair, verify a representative GPU workload before the change, after
+the upgrade, and after rollback.
 
 The opt-in [AICR Operator](https://github.com/NVIDIA/aicr/issues/3285) is one
 adoption path. Additional orchestration surfaces need an adopter and a
 maintenance owner. A tested version pair does not qualify a range, and a
 fresh-install result does not establish upgrade safety.
+
+## Project governance and release practices
+
+- **Maintainer responsibilities and decisions.** Keep the public roster current
+  with maintainer affiliations, responsibilities, and review ownership.
+  Document the nomination and voting process, and propose rules for balancing
+  representation across organizations and resolving tied votes.
+- **Community participation.** Hold a recurring public community meeting,
+  publish notes and project decisions, and document where contributors can ask
+  questions, propose changes, and get involved in reviews.
+- **Security and release continuity.** Keep vulnerability and Code of Conduct
+  reporting contacts and escalation paths current. Publish the project's
+  security self-assessment and repository safeguards, work toward the OpenSSF
+  Best Practices passing badge, and review licenses for artifacts AICR
+  distributes. Test that users can verify both older and newer releases and
+  validation results when signing identities change.
 
 ## Established capabilities
 
