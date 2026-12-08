@@ -1,9 +1,7 @@
 # AICR Roadmap
 
 AICR provides reproducible GPU Kubernetes configurations, published validation
-evidence, and stable integration interfaces. Near-term work expands qualified
-recipe coverage, enables partner-maintained integrations, and shortens the path
-to production workloads and safe changes through existing deployment tools.
+evidence, and stable integration interfaces.
 
 ## How to read this roadmap
 
@@ -17,18 +15,20 @@ under the [maturity](#maturity) rules below.
 
 ## Next six months
 
-We aim to demonstrate one partner-maintained integration in which an external
-team maintains its own catalog, uses its existing deployment tools, and
-publishes signed validation results from its own CI. We plan to qualify
-selected Run:ai inference configurations with a real serving workload and
-published performance results, and verify that a representative GPU workload
-runs before an upgrade, after the upgrade, and after rollback for one release
-pair.
+We aim to deliver three technical outcomes.
 
-We also plan to make it easier to contribute to and maintain AICR by
-documenting integrations in one place, holding regular public community
-meetings, and clarifying who reviews changes, makes project decisions, and
-manages releases.
+- Demonstrate one partner-run integration. The partner maintains the catalog,
+  uses its existing deployment tools, and publishes signed validation results
+  from its own CI.
+- Qualify selected Run:ai inference configurations with a real model serving
+  requests, and publish the performance results.
+- Test one upgrade and rollback between AICR releases. Verify that a
+  representative GPU workload runs before the upgrade, after the upgrade,
+  and after rollback.
+
+For contributors, we plan to publish a single integrations guide, hold
+regular public community meetings, and document who reviews changes,
+makes project decisions, and manages releases.
 
 ## Focus areas
 
@@ -71,9 +71,10 @@ vendor-neutral contracts for catalogs, discovery, validation, and evidence.
   components and publish portable, verifiable results
   ([#3923](https://github.com/NVIDIA/aicr/issues/3923),
   [#3933](https://github.com/NVIDIA/aicr/issues/3933)).
-- **Developer and contributor experience.** Assess configuration and diagnosis
-  workflows through coding agents, then address demonstrated friction. Improve
-  guides for catalog authoring, validation, and evidence publication.
+- **Developer and contributor experience.** Test how contributors use coding
+  agents to configure AICR and diagnose failures. Fix the problems those tests
+  uncover. Improve guides for catalog authoring, validation, and evidence
+  publication.
 - **CNCF AI Conformance.** Extend the existing checks and improve integration
   with the upstream test suite
   ([#3710](https://github.com/NVIDIA/aicr/issues/3710)).
